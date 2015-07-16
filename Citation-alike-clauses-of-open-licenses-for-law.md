@@ -1,3 +1,5 @@
+**Title**: Similarities and differences between the Share alike and Citation alike clauses of open licenses
+
 **Abstract**: share-alike is a well-known clause of share-alike licences, as [CC by-sa](http://creativecommons.org/licenses/by-sa/4.0/) and [CC by-nc-sa](http://creativecommons.org/licenses/by-nc-sa/4.0/). *Citation-alike* is new and under discussion, so the comparative analysis can explain better the *citation-alike* features.  As share-alike, the citation-alike clause  is also a contaminant license. But, while share-alike do “contamination by use”, the *citation-alike* do “contamination by citation”. While share-alike is usually an author's choice, the citation-alike describes better a set of documents or documental system (ex. [statutory law](https://en.wikipedia.org/wiki/Statutory_law))  where  “contamination by citation” must be a system's constraint.
 
 -----
