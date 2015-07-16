@@ -28,3 +28,14 @@ Illustrating use cases of the law-doc specialized licenses:
 * in OKFN (and similar) **reports**, to express the kind of openness of the legislation of a country. Example: [okfn/opendatacensus](https://github.com/okfn/opendatacensus).
 
 * in other type (not countries) of real life democratic communities, like **condominiums**, cooperatives, etc. They also produce "law" and  can do concrete use of  "law-doc licences".
+
+-------
+
+## More notes
+Notes complementing the discussion at [issue #144](https://github.com/okfn/opendefinition/issues/114).
+
+1. Perhaps, to align our interpretation of the problem, a question:<br/>
+"An [Open access journal](https://en.wikipedia.org/wiki/Open_access) is, *a priori*,  a set of works (set of articles) with licenses that are *OpenDefinition compliant*?" <br/>
+An analog question is possible: for check compliance of the set of all *law-documents*, at any of the *law-document repositories* (ex. [EU](http://eur-lex.europa.eu/n-lex/), [BR](http://www.lexml.gov.br/), [UK](http://www.legislation.gov.uk/browse), or law published by an [open government gazette](https://en.wikipedia.org/wiki/Government_gazette)).
+
+
