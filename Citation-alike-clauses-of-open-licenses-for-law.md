@@ -1,17 +1,17 @@
-**Title**: Similarities and differences between the Share alike and Citation alike clauses of open licenses
+**Title**: Similarities and differences between the share-alike and citation-alike clauses of open licenses
 
 **Abstract**: share-alike is a well-known clause of share-alike licences, as [CC by-sa](http://creativecommons.org/licenses/by-sa/4.0/) and [CC by-nc-sa](http://creativecommons.org/licenses/by-nc-sa/4.0/). *Citation-alike* is new and under discussion, so the comparative analysis can explain better the *citation-alike* features.  As share-alike, the citation-alike clause  is also a contaminant license. But, while share-alike do “contamination by use”, the *citation-alike* do “contamination by citation”. While share-alike is usually an author's choice, the citation-alike describes better a set of documents or documental system (ex. [statutory law](https://en.wikipedia.org/wiki/Statutory_law))  where  “contamination by citation” must be a system's constraint.
 
 -----
 
-The concept of *"contamination by citation"* was [expressed at issue #144](https://github.com/okfn/opendefinition/issues/114) and [this another informal discussion](http://opendata.stackexchange.com/questions/5600/how-to-demonstrate-that-a-document-cited-by-law-must-be-also-open-access).  This wiki-page perhaps explain better.
+The concept of *"contamination by citation"* was [expressed at issue #144](https://github.com/okfn/opendefinition/issues/114).  This wiki-page perhaps explain better.
 
 [OpenDefinition](http://opendefinition.org/od/) is a "metalicense", isn't a license... Thinking in licenses, and using the CC example of "complete set of licenses",  we can say that [there are 6 license types](http://creativecommons.org/licenses/)... So, we can put an objective question: *Which one do use for law document?* 
 
-When the question is addressed to democratic countries where “country's law has no copyright”, a rigorous answer is *"None of these 6 options"*. In that situation, the set of law documents (of the democratic country) have  a *constraint*: any other document (a table, a figure, a map, a technical norm, etc.) cited by a law of this set, must  has also no copyright.  Informally we can express this *constraint* as **"license contamination by citation"** &mdash; the license of the table, the figure, the map, or etc. must be the same license of the law that cited it.
+When the question is addressed to democratic countries where “country's law has no copyright”, a rigorous answer is *"None of these 6 options"*. In that situation, the set of law documents (of the democratic country) have  a *constraint*: any other document (a table, a figure, a map, a technical norm, etc.) cited by a law of this set, must  has also no copyright.  Informally we can express this *constraint* as **"license contamination by citation"** &mdash; the license of the cited object (table,  figure, map, norm, or etc.) must be the same license of the law that cited it.
 
 ### Law document licenses
-In general, for creative works, the license text is expressing "the will of the author". In collaborative documents, like Wikipedia, the license is an *a priori* decision and represents the "the will of the community" (ex. Wikipedians community). The "community" (and owner) of a set of federal law documents is all the people of the country, so, the license is a choice of the country, and an *a priori* choice for all set of law  documents, incluing the future documents.
+In general, for creative works, the license-text is expressing "the will of the author". In collaborative documents, like Wikipedia, the license is an *a priori* decision and represents the "the will of the community" (ex. Wikipedians community). The "community" (and owner) of a set of federal law documents is all the people of the country, so, the license is a choice of the country, and an *a priori* choice for all set of law  documents, incluing the future documents.
 
 Even without an explicit license declaration, we can say (imagine) that law document have a specific license. So, make sense to check (interpret) what is this license... For a specific country, is one of the 6, or a 7th license? What clauses this imaginary/interpreted license have? 
 
