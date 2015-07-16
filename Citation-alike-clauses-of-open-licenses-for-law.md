@@ -25,6 +25,6 @@ In a context of *“democratic countries where country's law has no copyright”
 ### Use cases of a license with citation-alike clause 
 Illustrating use cases of the law-doc specialized licenses:
 
-* in OKFN (and similar) **reports**, to express the kind of openness of the legislation of a country.
+* in OKFN (and similar) **reports**, to express the kind of openness of the legislation of a country. Example: [okfn/opendatacensus](https://github.com/okfn/opendatacensus).
 
 * in other type (not countries) of real life democratic communities, like **condominiums**, cooperatives, etc. They also produce "law" and  can do concrete use of  "law-doc licences".
