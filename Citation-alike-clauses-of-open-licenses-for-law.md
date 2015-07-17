@@ -29,6 +29,17 @@ Illustrating use cases of the law-doc specialized licenses:
 
 * in other type (not countries) of real life democratic communities, like **condominiums**, cooperatives, etc. They also produce "law" and  can do concrete use of  "law-doc licences".
 
+## Rationale
+If a (open) law-document cites another document, the (open) licence must be the same in the cited document. Why?
+
+### Perverse obligation
+There are many scholar/scientific demonstrations of "information asymmetry", "conflict of interests", etc. Summarizing in rough words:
+
+When citizen must respect an obligation described by law-document, and this description is incomplete, needing to access a *cited document* that is not free as law-document, this is a situation of "legalized corruption": the legislator can write law to get money.
+
+### Trade barrier
+"Pay for norm" is a [trade barrier](http://www.academia.edu/8732380/Information_Asymmetries_as_Trade_Barriers_ISO_9000_Increases_International_Commerce) in the case of (example) ISO standards,  and this barrier is amplified when you are in a   development country...  This is the economic rationale for the "contamination by citation" principle... 
+
 -------
 
 ## More notes
