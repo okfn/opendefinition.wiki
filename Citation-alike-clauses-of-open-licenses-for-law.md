@@ -10,7 +10,7 @@ But, while share-alike do “contamination by use”, the *citation-alike* do �
 The concept of *"contamination by citation"* was [expressed at issue #144](https://github.com/okfn/opendefinition/issues/114).  This wiki-page perhaps explain better.
 
 [OpenDefinition](http://opendefinition.org/od/) is a "metalicense", isn't a license... 
-Because can be applied to software, or content, or database, or any open material... So, we can understand  that OpenDefinition can be applied to a "set of related contents", for example a Wiki with its set of related articles, or a legal system with its set of related law-documents expressiong citizen obligations.
+Because can be applied to software, or content, or database, or any open material... So, we can understand  that OpenDefinition can be applied to a "set of related contents", for example a Wiki with its set of related articles, or a legal system with its set of related documents expressiong citizen obligations.
 
 Thinking in licenses, and using the [CC](https://en.wikipedia.org/wiki/Creative_Commons_license) example of "complete set of licenses",  we can say that [there are 7 license types](https://en.wikipedia.org/wiki/Creative_Commons_license#/media/File:Ordering_of_Creative_Commons_licenses_from_most_to_least_open.png)... So, we can put an objective question: *Which one do use for law-document?*  (the license for each law-document or a special licence for the whole set?) 
 
